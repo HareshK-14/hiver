@@ -9,7 +9,7 @@
 
 ## SUPPORTLENS AI 🛡️ 
 
-### Evidence-First Customer Support Copilot & Intelligence Platform
+### Evidence-First Customer Support Copilot & Intelligence Platform 
 
 [![React](https://img.shields.io/badge/REACT-18.3-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
 [![Vite](https://img.shields.io/badge/VITE-8.2-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev)
