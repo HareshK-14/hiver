@@ -7,7 +7,7 @@
 ╚══════╝ ╚═════╝ ╚═╝     ╚═╝      ╚═════╝ ╚═╝  ╚═╝   ╚═╝   ╚══════╝╚══════╝╚═╝  ╚═══╝╚══════╝    ╚═╝  ╚═╝╚═╝
 ```
 
-## SUPPORTLENS AI 🛡️
+## SUPPORTLENS AI 🛡️ 
 
 ### Evidence-First Customer Support Copilot & Intelligence Platform
 
